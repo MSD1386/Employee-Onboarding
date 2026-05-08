@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="23129b73832483109dcff6b6feaad372" label="Employee Onboarding" max_length="40" name="x_1766827_employ_0_employee_onboarding" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Employee name" max_length="40" name="u_string_2" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+    </element>
+</database>
